@@ -1,16 +1,49 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Nihar Dukale</h1>
+<h3 align="center">Data Science & Machine Learning Enthusiast | MERN Stack Developer</h3>
 
-<!--
-**Nihar2023/Nihar2023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 About Me  
+- 🎓 BE Computer Engineering (2025)  
+- 🔍 Passionate about **Machine Learning, Deep Learning, NLP, Data Analytics & AI**  
+- 💻 Experienced in building **Flask, MERN & Python-based ML applications**  
+- 🧠 Strong foundation in **DSA, SQL, NoSQL, MongoDB, and XGBoost models**  
+- 🌱 Currently working on: **British Airways Lounge Demand Forecasting Project**  
+- ⚡ Fun fact: I go to the gym daily & love hiking 🌄  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack  
+
+**Languages:**  
+Python • JavaScript • SQL • NoSQL  
+
+**Data Science Libraries:**  
+NumPy • Pandas • Scikit-Learn • XGBoost • TensorFlow • Keras • Matplotlib • Seaborn  
+
+**Web & App Development:**  
+Flask • React • MERN Stack • REST APIs  
+
+**Databases:**  
+MongoDB • MySQL  
+
+**Tools:**  
+Git • Docker • Jupyter Notebook • VS Code  
+
+---
+
+### 📌 Featured Projects  
+
+#### 🔥 **1. House Price Prediction**  
+End-to-end ML model with full UI for price prediction.  
+📁 *Add Repo Link Here*
+
+---
+
+### 🤝 Connect With Me  
+- 📧 Email: **nihardukale@gmail.com**  
+- 💼 LinkedIn: *https://www.linkedin.com/in/nihar-dukale-4a910a391/*  
+
+---
+
+⭐ **If you like my projects, consider giving them a star!**
