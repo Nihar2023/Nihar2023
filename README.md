@@ -17,6 +17,8 @@
 
 **Languages:** Python • SQL
 
+**Cloud:** GCP
+
 **Data Engineering:** ETL • Data Pipelines • Data Warehousing • Data Transformation
 
 **Databases:** PostgreSQL • MySQL • MongoDB
